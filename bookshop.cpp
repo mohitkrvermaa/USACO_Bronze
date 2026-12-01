@@ -5,9 +5,8 @@ using namespace std;
 
 int main()
 {
-    ios::sync_with_stdio(false);
-    cin.tie(nullptr);
-
+    
+//CSES BOOK SHOP PROBLEM
     int n, x;
     cin >> n >> x;
 
